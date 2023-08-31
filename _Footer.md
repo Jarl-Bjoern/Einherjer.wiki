@@ -1,1 +1,1 @@
-Copyright: Rainer Christian Bjoern Herold
+Please do not use the program for illegal activities.
