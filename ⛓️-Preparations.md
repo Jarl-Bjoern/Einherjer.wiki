@@ -1,0 +1,32 @@
+## ⚔ Download and start the tool
+First of all, a `virtual environment` for Python must be created.
+```bash
+sudo git clone https://github.com/Jarl-Bjoern/einherjer/
+cd einherjer
+sudo virtualenv venv
+source venv/bin/activate
+sudo pip3 install -r Setup/requirements.txt
+deactivate
+```
+
+After that you must install the `chromium` and `chromium-driver` packages.
+```bash
+sudo apt install -y chromium chromium-driver
+```
+
+Since the latest release of Kali, certain global packages still need to be installed, so it is recommended to use the command below.
+```bash
+cd einherjer
+pip3 install -r Setup/requirements.txt
+```
+
+### ⚔ Starting the tool
+#### Linux
+```bash
+sudo python3 Einherjer.py
+```
+
+#### Windows
+```PowerShell
+python Einherjer.py
+```
