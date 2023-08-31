@@ -1,1 +1,1 @@
-test
+Copyright: Rainer Christian Bjoern Herold
