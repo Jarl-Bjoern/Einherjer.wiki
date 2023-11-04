@@ -1,1 +1,1 @@
-Please do not use the program for illegal activities.
+Please do not use the program for illegal intentions.
