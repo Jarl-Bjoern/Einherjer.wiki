@@ -3,9 +3,10 @@ First of all, a `virtual environment` for Python must be created.
 ```bash
 sudo git clone https://github.com/Jarl-Bjoern/einherjer/
 cd einherjer
-sudo virtualenv venv
+sudo apt install -y libcurl4-openssl-dev
+python3 -m virtualenv venv
 source venv/bin/activate
-sudo pip3 install -r Setup/requirements.txt
+pip3 install -r Setup/requirements.txt
 deactivate
 ```
 
