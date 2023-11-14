@@ -10,6 +10,11 @@ pip3 install -r Setup/requirements.txt
 deactivate
 ```
 
+Sometimes are the following package missing to install `pycurl`.
+```bash
+apt install -y libcurl4-openssl-dev
+```
+
 After that you must install the `chromium` and `chromium-driver` packages.
 ```bash
 sudo apt install -y chromium chromium-driver
