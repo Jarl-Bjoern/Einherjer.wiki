@@ -1,5 +1,5 @@
 ## ⚔ Download And Start The Tool
-### ⚔ Run Setup File
+### ⚔ Run The Provided Setup File
 An installation script has been generated so that the tool can now be installed.
 ```r
 sudo bash Setup/Setup.sh
