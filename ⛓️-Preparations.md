@@ -1,11 +1,11 @@
-## ⚔ Download and start the tool
+## ⚔ Download And Start The Tool
+### ⚔ Run Setup File
 An installation script has been generated so that the tool can now be installed.
 ```r
 sudo bash Setup/Setup.sh
 ```
 
--------
-
+### ⚔ Manual Installation
 First of all, a `virtual environment` for Python must be created.
 ```bash
 sudo git clone https://github.com/Jarl-Bjoern/einherjer/
