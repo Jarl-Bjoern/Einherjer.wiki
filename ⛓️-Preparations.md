@@ -1,4 +1,11 @@
 ## ⚔ Download and start the tool
+An installation script has been generated so that the tool can now be installed.
+```r
+sudo bash Setup/Setup.sh
+```
+
+-------
+
 First of all, a `virtual environment` for Python must be created.
 ```bash
 sudo git clone https://github.com/Jarl-Bjoern/einherjer/
@@ -12,7 +19,7 @@ deactivate
 
 Sometimes are the following package missing to install `pycurl`.
 ```bash
-apt install -y libcurl4-openssl-dev
+sudo apt install -y libcurl4-openssl-dev
 ```
 
 After that you must install the `chromium` and `chromium-driver` packages.
