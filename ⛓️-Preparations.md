@@ -1,11 +1,11 @@
-## ⚔ Download And Start The Tool
-### ⚔ Run The Provided Setup File
+## ⛓️ Download And Start The Tool
+### ⛓️ Run The Provided Setup File
 An installation script has been generated so that the tool can now be installed.
 ```r
 sudo bash Setup/Setup.sh
 ```
 
-### ⚔ Manual Installation
+### ⛓️ Manual Installation
 First of all, a `virtual environment` for Python must be created.
 ```bash
 sudo git clone https://github.com/Jarl-Bjoern/einherjer/
@@ -33,7 +33,7 @@ cd einherjer
 pip3 install -r Setup/requirements.txt
 ```
 
-### ⚔ Starting the tool
+### ⛓️ Starting the tool
 #### Linux
 ```bash
 sudo python3 Einherjer.py
