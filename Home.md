@@ -9,5 +9,6 @@ You can choose the topics from the provided `Table of Contents` on the right sid
 - [📃 Features overview](https://github.com/Jarl-Bjoern/Einherjer/wiki/%F0%9F%93%83-Features-overview)
 - [⛓️ Preparations](https://github.com/Jarl-Bjoern/Einherjer/wiki/%E2%9B%93%EF%B8%8F-Preparations)
 - [⚔ Tool Usage](https://github.com/Jarl-Bjoern/Einherjer/wiki/%E2%9A%94-Tool-Usage)
+- [☢️ Cheat Sheet]
 
 UNDER CONSTRUCTION
