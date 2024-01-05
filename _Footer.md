@@ -1,1 +1,1 @@
-Please do not use the program for illegal intentions.
+Created by Rainer Christian Bjoern Herold (Jarl-Bjoern)
