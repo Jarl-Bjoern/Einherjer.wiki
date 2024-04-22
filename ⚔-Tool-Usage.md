@@ -75,3 +75,28 @@ program arguments:
                                                                                                                                                                                                                                                                                                                             
                         ---------------------------------------------------------------                                                                                                                                                                                                                                                                                                                                                       
 ```
+<br /><br />
+
+# ⚔ Brute-Force Mode
+
+UNDER CONSTRUCTION
+
+# ⚔ Community Mode
+
+UNDER CONSTRUCTION
+
+# ⚔ Detector Mode
+
+UNDER CONSTRUCTION
+
+# ⚔ Filter Mode
+
+UNDER CONSTRUCTION
+
+# ⚔ Fuzzing Mode
+
+UNDER CONSTRUCTION
+
+# ⚔ Scanning Mode
+
+UNDER CONSTRUCTION
