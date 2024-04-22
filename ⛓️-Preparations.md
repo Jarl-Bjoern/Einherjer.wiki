@@ -10,21 +10,11 @@ First of all, a `virtual environment` for Python must be created.
 ```bash
 sudo git clone https://github.com/Jarl-Bjoern/einherjer/
 cd einherjer
-sudo apt install -y libcurl4-openssl-dev
+sudo apt install -y libcurl4-openssl-dev chromium chromium-driver python3-venv python3-pip
 python3 -m virtualenv venv
 source venv/bin/activate
 pip3 install -r Setup/requirements.txt
 deactivate
-```
-
-Sometimes are the following package missing to install `pycurl`.
-```bash
-sudo apt install -y libcurl4-openssl-dev
-```
-
-After that you must install the `chromium` and `chromium-driver` packages.
-```bash
-sudo apt install -y chromium chromium-driver
 ```
 
 Since the latest release of Kali, certain global packages still need to be installed, so it is recommended to use the command below.
