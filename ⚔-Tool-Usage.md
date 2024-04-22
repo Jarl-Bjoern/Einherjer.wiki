@@ -1,3 +1,9 @@
+# ⚔ Categories
+
+At the initial start, various categories are displayed, which must always be in the first position in order to be able to interact with the category.
+
+Example: `python3 Einherjer.py --scanning-mode <ARGUMENTS>`
+
 ```python
 -------------------------------------------------------------------------------------
 |  Rainer Christian Bjoern Herold                                                   |
