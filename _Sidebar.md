@@ -9,4 +9,4 @@
 ---
 - [☢️ Cheat Sheet](https://github.com/Jarl-Bjoern/Einherjer/wiki/%E2%98%A2%EF%B8%8F-Cheat-Sheet)
 ---
-- [📝 Customization of the Templates]()
+- [📝 Customization of the Templates](https://github.com/Jarl-Bjoern/Einherjer/wiki/%F0%9F%93%9DCustomization-of-the-Templates)
