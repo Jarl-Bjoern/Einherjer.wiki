@@ -1,17 +1,17 @@
 ## ⛓️ Download and Start The Tool
 ### ⛓️ Run The Provided Setup File
 An installation script has been generated so that the tool can now be installed.
-```r
+```terminal
 sudo bash Setup/Setup.sh
 ```
 
 ### ⛓️ Starting the tool
 #### Linux
-```bash
+```terminal
 sudo python3 Einherjer.py
 ```
 
 #### Windows
-```PowerShell
+```terminal
 python Einherjer.py
 ```
