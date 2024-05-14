@@ -5,24 +5,6 @@ An installation script has been generated so that the tool can now be installed.
 sudo bash Setup/Setup.sh
 ```
 
-### ⛓️ Manual Installation
-First of all, a `virtual environment` for Python must be created.
-```bash
-sudo git clone https://github.com/Jarl-Bjoern/einherjer/
-cd einherjer
-sudo apt install -y libcurl4-openssl-dev chromium chromium-driver python3-venv python3-pip
-python3 -m virtualenv venv
-source venv/bin/activate
-pip3 install -r Setup/requirements.txt
-deactivate
-```
-
-Since the latest release of Kali, certain global packages still need to be installed, so it is recommended to use the command below.
-```bash
-cd einherjer
-pip3 install -r Setup/requirements.txt
-```
-
 ### ⛓️ Starting the tool
 #### Linux
 ```bash
