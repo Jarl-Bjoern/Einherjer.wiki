@@ -2,6 +2,6 @@ All customizable templates are located in the `Config` folder within the tool di
 
 | Template | Description |
 | -- | -- |
-| `http_config` | Lorem |
-| `ssh_ciphers` | Lorem |
-| `ssl_ciphers` | Lorem |
+| `http_config` | The file contains all configuration parameters that are checked via the HTTP protocol. |
+| `ssh_ciphers` | The file contains all SSH cipher suites that are currently classified as secure. |
+| `ssl_ciphers` | This file contains a regular expression command which filters out all bad TLS cipher suites. |
