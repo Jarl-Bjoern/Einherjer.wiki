@@ -3,8 +3,11 @@
 <h2>Official instruction manual of Einherjer</h2>
 
 You can choose the topics from the provided `Table of Contents` on the right side from the respective categories. Please note that only the top categories such as `Preparations` link directly to a single page.
+<br /><br />
 
-<strong>Please do `not` use the program `for illegal intentions`.</strong><br />
+> [!IMPORTANT]
+> <strong>Please do `not` use the program `for illegal intentions`.</strong><br />
+<br />
 
 UNDER CONSTRUCTION
 
