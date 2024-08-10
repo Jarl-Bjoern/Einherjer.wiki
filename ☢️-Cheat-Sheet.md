@@ -1,5 +1,17 @@
 This page provides an overview of all available parameters.
 
+# Filter Mode
+
+| Command | Description |
+| ---- | --- |
+| `Einherjer` | Lorem ipsum. |
+| `Einherjer` | Lorem ipsum. |
+| `Einherjer` | Lorem ipsum. |
+| `Einherjer` | Lorem ipsum. |
+| `Einherjer` | Lorem ipsum. |
+
+# Scanning Mode
+
 | Command | Description |
 | ---- | --- |
 | `Einherjer --scanning-mode -sSs -iL targets.txt` | This setting is used to check all web pages and then generate screenshots. |
