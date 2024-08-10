@@ -2,7 +2,7 @@
 
 At the initial start, various categories are displayed, which must always be in the first position in order to be able to interact with the category.
 
-Example: `python3 Einherjer.py --scanning-mode <ARGUMENTS>`
+Example: `einherjer --scanning-mode <ARGUMENTS>`
 
 ```python
 -------------------------------------------------------------------------------------
