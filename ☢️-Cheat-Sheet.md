@@ -4,8 +4,8 @@ This page provides an overview of all available parameters.
 
 | Command | Description |
 | ---- | --- |
-| `Einherjer --filter-mode -nSSH <NMAP_RESULTS_LOCATION>` | The setting reads an separate NMAP ssh script output and filters it to generate a CSV file.. |
-| `Einherjer --filter-mode -nSMB <NMAP_RESULTS_LOCATION>` | The setting reads an separate NMAP smb script output and filters it to generate a CSV file.. |
+| `Einherjer --filter-mode -nSSH <NMAP_RESULTS_LOCATION>` | The setting reads an separate NMAP ssh script output and filters it to generate a CSV file. |
+| `Einherjer --filter-mode -nSMB <NMAP_RESULTS_LOCATION>` | The setting reads an separate NMAP smb script output and filters it to generate a CSV file. |
 | `Einherjer --filter-mode -sL <SCREENSHOT_LOCATION>` | The setting draws a black frame around all screenshots in the supplied folder. |
 | `Einherjer` | Lorem ipsum. |
 | `Einherjer` | Lorem ipsum. |
