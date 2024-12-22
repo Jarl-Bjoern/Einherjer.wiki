@@ -9,7 +9,8 @@ You can choose the topics from the provided `Table of Contents` on the right sid
 > <strong>Please do `not` use the program `for illegal intentions`.</strong><br />
 <br />
 
-UNDER CONSTRUCTION
+> [!WARNING]
+> UNDER CONSTRUCTION
 
 # 📖 Table of Contents
 - [🏠 Home](https://github.com/Jarl-Bjoern/Einherjer/wiki)
